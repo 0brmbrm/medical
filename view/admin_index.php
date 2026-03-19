@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
@@ -8,11 +9,11 @@
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <title>Medico - Bootstrap Admin Dashboard </title>
     <!-- Favicon icon -->
-    <link rel="icon" type="image/png" sizes="16x16" href="source-template/assets_admin/images/favicon.png">
-    <link rel="stylesheet" href="source-template/assets_admin/vendor/jqvmap/css/jqvmap.min.css">
-	<link rel="stylesheet" href="source-template/assets_admin/vendor/chartist/css/chartist.min.css">
-	<link rel="stylesheet" href="source-template/assets_admin/vendor/bootstrap-select/dist/css/bootstrap-select.min.css">
-    <link rel="stylesheet" href="source-template/assets_admin/css/style.css">
+    <link rel="icon" type="image/png" sizes="16x16" href="view/assets/images/favicon.png">
+    <link rel="stylesheet" href="view/vendor/jqvmap/css/jqvmap.min.css">
+	<link rel="stylesheet" href="view/vendor/chartist/css/chartist.min.css">
+	<link rel="stylesheet" href="view/vendor/bootstrap-select/dist/css/bootstrap-select.min.css">
+    <link rel="stylesheet" href="view/assets/css/style.css">
 
 </head>
 
@@ -42,9 +43,9 @@
         ***********************************-->
         <div class="nav-header">
             <a href="index.html" class="brand-logo">
-                <img class="logo-abbr" src="source-template/assets_admin/images/logo-white.png" alt="">
-                <img class="logo-compact" src="source-template/assets_admin/images/logo-text-white.png" alt="">
-                <img class="brand-title" src="source-template/assets_admin/images/logo-text-white.png" alt="">
+                <img class="logo-abbr" src="view/assets/images/logo-white.png" alt="">
+                <img class="logo-compact" src="view/assets/images/logo-text-white.png" alt="">
+                <img class="brand-title" src="view/assets/images/logo-text-white.png" alt="">
             </a>
 
             <div class="nav-control">
@@ -143,7 +144,7 @@
                             </li>
                             <li class="nav-item dropdown header-profile">
                                 <a class="nav-link" href="#" role="button" data-toggle="dropdown">
-                                    <img src="source-template/assets_admin/images/profile/pic1.jpg" width="20" alt=""/>
+                                    <img src="view/assets/images/profile/pic1.jpg" width="20" alt=""/>
                                 </a>
                                 <div class="dropdown-menu dropdown-menu-right">
                                     <a href="app-profile.html" class="dropdown-item ai-icon">
@@ -154,7 +155,7 @@
                                         <svg id="icon-inbox" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-mail"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
                                         <span class="ml-2">Inbox </span>
                                     </a>
-                                    <a href="page-login.html" class="dropdown-item ai-icon">
+                                    <a href="view/modules/login.php" class="dropdown-item ai-icon">
                                         <svg id="icon-logout" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-log-out"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path><polyline points="16 17 21 12 16 7"></polyline><line x1="21" y1="12" x2="9" y2="12"></line></svg>
                                         <span class="ml-2">Logout </span>
                                     </a>
@@ -434,7 +435,7 @@
                             <div class="card-body">
                                 <div class="text-center">
                                     <div class="profile-photo">
-										<img src="source-template/assets_admin/images/profile/profile.png" width="100" class="img-fluid rounded-circle" alt="">
+										<img src="view/assets/images/profile/profile.png" width="100" class="img-fluid rounded-circle" alt="">
 									</div>
                                     <h3 class="mt-4 mb-1">Deangelo Sena</h4>
                                     <p class="text-muted">Senior Doctor</p>
@@ -604,7 +605,7 @@
                                 <ul class="list-group list-group-flush">
 									<li class="list-group-item">
 										<a class="timeline-panel text-muted d-flex align-items-center" href="javascript:void(0);">
-											<img class="rounded-sm" alt="image" width="50" src="source-template/assets_admin/images/avatar/1.jpg">
+											<img class="rounded-sm" alt="image" width="50" src="view/assets/images/avatar/1.jpg">
 											<div class="col pr-1">
 												<h5 class="mb-1">James Logan</h5>
 												<div class="d-flex align-items-center justify-content-between">
@@ -622,7 +623,7 @@
 									</li>
 									<li class="list-group-item">
 										<a class="timeline-panel text-muted d-flex align-items-center" href="javascript:void(0);">
-											<img class="rounded-sm" alt="image" width="50" src="source-template/assets_admin/images/avatar/2.jpg">
+											<img class="rounded-sm" alt="image" width="50" src="view/assets/images/avatar/2.jpg">
 											<div class="col pr-1">
 												<h5 class="mb-1">Muhammad Clay</h5>
 												<div class="d-flex align-items-center justify-content-between">
@@ -640,7 +641,7 @@
 									</li>
 									<li class="list-group-item">
 										<a class="timeline-panel text-muted d-flex align-items-center" href="javascript:void(0);">
-											<img class="rounded-sm" alt="image" width="50" src="source-template/assets_admin/images/avatar/3.jpg">
+											<img class="rounded-sm" alt="image" width="50" src="view/assets/images/avatar/3.jpg">
 											<div class="col pr-1">
 												<h5 class="mb-1">Jacob Tucker</h5>
 												<div class="d-flex align-items-center justify-content-between">
@@ -658,7 +659,7 @@
 									</li>
 									<li class="list-group-item">
 										<a class="timeline-panel text-muted d-flex align-items-center" href="javascript:void(0);">
-											<img class="rounded-sm" alt="image" width="50" src="source-template/assets_admin/images/avatar/4.jpg">
+											<img class="rounded-sm" alt="image" width="50" src="view/assets/images/avatar/4.jpg">
 											<div class="col pr-1">
 												<h5 class="mb-1">Harry Parker</h5>
 												<div class="d-flex align-items-center justify-content-between">
@@ -985,25 +986,25 @@
         Scripts
     ***********************************-->
     <!-- Required vendors -->
-    <script src="source-template/assets_admin/vendor/global/global.min.js"></script>
-    <script src="source-template/assets_admin/js/deznav-init.js"></script>	
-	<script src="source-template/assets_admin/vendor/bootstrap-select/dist/js/bootstrap-select.min.js"></script>
-    <script src="source-template/assets_admin/js/custom.min.js"></script>
+    <script src="view/vendor/global/global.min.js"></script>
+    <script src="view/js/deznav-init.js"></script>	
+	<script src="view/vendor/bootstrap-select/dist/js/bootstrap-select.min.js"></script>
+    <script src="view/js/custom.min.js"></script>
 
     <!-- Vectormap -->
-    <script src="source-template/assets_admin/vendor/chart.js/Chart.bundle.min.js"></script>
-    <script src="source-template/assets_admin/vendor/gaugeJS/dist/gauge.min.js"></script>
+    <script src="view/vendor/chart.js/Chart.bundle.min.js"></script>
+    <script src="view/vendor/gaugeJS/dist/gauge.min.js"></script>
 
 	<!-- Counter Up -->
-    <script src="source-template/assets_admin/vendor/waypoints/jquery.waypoints.min.js"></script>
-    <script src="source-template/assets_admin/vendor/jquery.counterup/jquery.counterup.min.js"></script>
+    <script src="view/vendor/waypoints/jquery.waypoints.min.js"></script>
+    <script src="view/vendor/jquery.counterup/jquery.counterup.min.js"></script>
 
 	<!-- Demo scripts -->
-    <script src="source-template/assets_admin/js/dashboard/dashboard.js"></script>
+    <script src="view/js/dashboard/dashboard.js"></script>
 
 	<!-- Svganimation scripts -->
-    <script src="source-template/assets_admin/vendor/svganimation/vivus.min.js"></script>
-    <script src="source-template/assets_admin/vendor/svganimation/svg.animation.js"></script>
+    <script src="view/vendor/svganimation/vivus.min.js"></script>
+    <script src="view/vendor/svganimation/svg.animation.js"></script>
 	
 </body>
 </html>
